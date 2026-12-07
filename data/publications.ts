@@ -13,7 +13,7 @@ export const publications: Publication[] = [
     link: "https://llong-cs.github.io/EgoGuidance/"
   },
   {
-    venue: "Preprint",
+    venue: "NeurIPS 2026",
     title: "dRAE: Representation Autoencoder with Hyper-Spherical Codes",
     authors: "Tianren Ma, <span class='italic font-bold'>Lin Long</span>, Chuyan Chen, Mu Zhang, Junbo Zhao, Tong Zhang, Qixiang Ye",
     link: "https://arxiv.org/abs/2607.22148"
