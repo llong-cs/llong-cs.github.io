@@ -8,6 +8,12 @@ export interface Publication {
 export const publications: Publication[] = [
   {
     venue: "Preprint",
+    title: "Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos",
+    authors: "<span class='italic font-bold'>Lin Long*</span>, Tianren Ma*, Zhong Chu*, Di Wu*, Maosong Cao, Junbo Zhao, Shanghang Zhang",
+    link: "https://llong-cs.github.io/EgoGuidance/"
+  },
+  {
+    venue: "Preprint",
     title: "dRAE: Representation Autoencoder with Hyper-Spherical Codes",
     authors: "Tianren Ma, <span class='italic font-bold'>Lin Long</span>, Chuyan Chen, Mu Zhang, Junbo Zhao, Tong Zhang, Qixiang Ye",
     link: "https://arxiv.org/abs/2607.22148"
