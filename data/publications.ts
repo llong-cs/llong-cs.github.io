@@ -7,12 +7,6 @@ export interface Publication {
 
 export const publications: Publication[] = [
   {
-    venue: "Preprint",
-    title: "Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos",
-    authors: "<span class='italic font-bold'>Lin Long*</span>, Tianren Ma*, Zhong Chu*, Di Wu*, Maosong Cao, Junbo Zhao, Shanghang Zhang",
-    link: "https://llong-cs.github.io/EgoGuidance/"
-  },
-  {
     venue: "NeurIPS 2026",
     title: "dRAE: Representation Autoencoder with Hyper-Spherical Codes",
     authors: "Tianren Ma, <span class='italic font-bold'>Lin Long</span>, Chuyan Chen, Mu Zhang, Junbo Zhao, Tong Zhang, Qixiang Ye",
@@ -47,5 +41,11 @@ export const publications: Publication[] = [
     title: "Positive-Unlabeled Learning by Latent Group-Aware Meta Disambiguation",
     authors: "<span class='italic font-bold'>Lin Long*</span>, Haobo Wang*, Zhijie Jiang, Lei Feng, Chang Yao, Gang Chen, Junbo Zhao",
     link: "https://openaccess.thecvf.com/content/CVPR2024/papers/Long_Positive-Unlabeled_Learning_by_Latent_Group-Aware_Meta_Disambiguation_CVPR_2024_paper.pdf"
+  },
+  {
+    venue: "Preprint",
+    title: "Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos",
+    authors: "<span class='italic font-bold'>Lin Long*</span>, Tianren Ma*, Zhong Chu*, Di Wu*, Maosong Cao, Junbo Zhao, Shanghang Zhang",
+    link: "https://llong-cs.github.io/EgoGuidance/"
   }
 ];
